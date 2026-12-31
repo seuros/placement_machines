@@ -1,5 +1,5 @@
 {
-  ".": "0.4.3",
-  "ext/placement_machines_native/core": "0.5.1",
-  "ext/placement_machines_native/ffi": "0.1.7"
+  ".": "0.4.4",
+  "ext/placement_machines_native/core": "0.5.2",
+  "ext/placement_machines_native/ffi": "0.1.8"
 }
