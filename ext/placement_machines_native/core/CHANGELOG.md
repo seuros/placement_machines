@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.5.2](https://github.com/seuros/placement_machines/compare/placement-machines-v0.5.1...placement-machines-v0.5.2) (2026-12-31)
+
+
+### Bug Fixes
+
+* **deps:** require magnus 0.10 and matryona-machines 0.8 ([6e9f78c](https://github.com/seuros/placement_machines/commit/6e9f78ca26a15a00870977eacf2e291680776c7b))
+
 ## [0.5.1](https://github.com/seuros/placement_machines/compare/placement-machines-v0.5.0...placement-machines-v0.5.1) (2026-11-16)
 
 
